@@ -1,0 +1,2 @@
+# ceritanya
+asli cerita
